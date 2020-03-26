@@ -13,5 +13,6 @@ Don't use Zoom. Webex is ok, jit.si is preferred.
 Signal, Wire, Threema are preferred.
 
 ### Collaboration
-Microsoft teams, Trello
+Microsoft teams, Trello.
+
 [60 tools compared](https://biz30.timedoctor.com/online-collaboration-tools/)
